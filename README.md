@@ -1,6 +1,6 @@
-# web-service-portal · 建站服务个人门户网站
+# web-service-portal · 艾可建站（Echo）个人门户网站
 
-个人一站式数字服务门户：门户网站设计、SEO 优化、域名注册、网站搭建、软件测试，并提供面向 AI 搜索的 GEO（生成式引擎）优化。
+艾可建站（Echo）个人一站式数字服务门户：门户网站设计、SEO 优化、域名注册、网站搭建、软件测试，并提供面向 AI 搜索的 GEO（生成式引擎）优化。
 
 - 主站（线上）：https://q20pkrq8xzn7v.space.mcode.cn
 - GitHub Pages 镜像：https://bingfeng288.github.io/web-service-portal/

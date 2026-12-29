@@ -31,23 +31,25 @@ wd.ellipse((820,-300,1440,240),fill=(201,123,63,22))
 img=Image.alpha_composite(img.convert("RGBA"),wash).convert("RGB")
 d=ImageDraw.Draw(img)
 
-# brand mark
+# brand mark (E monogram)
 d.rounded_rectangle((72,58,124,110),radius=14,fill=PRIMARY)
-d.text((86,68),"建",font=load(SANS,26),fill=(255,255,255))
-d.text((142,60),"建站服务",font=load(SANS,30),fill=INK)
-d.text((143,95),"DESIGN · SEO · GEO · BUILD · TEST",font=f_latin,fill=MUTED)
+for _r in [(82,68,88,100),(82,68,112,74),(82,80,106,86),(82,94,112,100)]:
+    d.rounded_rectangle(_r,radius=2,fill=(247,245,240))
+d.text((142,58),"艾可建站",font=load(SANS,30),fill=INK)
+d.text((143,95),"ECHO · DESIGN · SEO · GEO · BUILD · TEST",font=f_latin,fill=MUTED)
 
 # headline
 d.text((72,170),"把网站做扎实，",font=f_head,fill=INK)
 d.text((72,248),"让搜索与 AI 都能读懂你",font=f_head2,fill=PRIMARY)
 
-d.text((74,336),"门户网站设计 · SEO / GEO 优化 · 域名注册 · 网站搭建 · 软件测试",font=f_sub,fill=INK2)
+d.text((74,328),"门户网站设计 · SEO / GEO 优化 · 域名注册",font=f_sub,fill=INK2)
+d.text((74,362),"网站搭建 · 软件测试 · 交付源码与清单",font=f_sub,fill=INK2)
 
 # divider + contact
-d.line([(72,392),(700,392)],fill=LINE,width=2)
-d.text((72,412),"电话 / 微信  18336972050",font=f_mono,fill=INK)
-d.text((72,452),"邮箱  a736348762@163.com",font=f_mono2,fill=INK2)
-d.text((72,502),"工作日 09:00–21:00 响应  ·  中国大陆  ·  交付源码与清单",font=f_small,fill=MUTED)
+d.line([(72,404),(700,404)],fill=LINE,width=2)
+d.text((72,420),"电话 / 微信  18336972050",font=f_mono,fill=INK)
+d.text((72,458),"邮箱  a736348762@163.com",font=f_mono2,fill=INK2)
+d.text((72,504),"工作日 09:00–21:00 响应  ·  中国大陆  ·  交付源码与清单",font=f_small,fill=MUTED)
 
 # right: stylized page card
 cx0,cy0,cx1,cy1=790,150,1128,500
